@@ -1,6 +1,6 @@
 # Ira Gordon IV Portfolio
 
-#### Microsecond Limit Order Book | Electron.NET (classic) | C++ (v20)
+#### NASDAQ ITCH 5.0 Parser | Electron.NET (classic) | C# (.NET 10)
 * Black-Scholes pricer, high-frequency trading (HFT) system precursor
 * Implemented in C# (.NET 10) to stream, decode, and aggregate binary NASDAQ ITCH 5.0 market data feeds at 30,000+ messages per second
 * Zero-heap allocations for optimal memory management
