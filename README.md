@@ -14,3 +14,12 @@
 * Plugin Architecture for the UI with no recompilation.
 
 [![Microsecond Limit Order Book demo](https://img.youtube.com/vi/9kAs8YHRLos/maxresdefault.jpg)](https://www.youtube.com/watch?v=9kAs8YHRLos)
+
+---
+
+## 💬 Contact Me
+
+📧 development@iragordon.com  
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/ira-gordon-06b8bbb/)  
+
+Let me know if you want to discuss the architecture or performance metrics.
