@@ -1,4 +1,4 @@
-# Ira Gordon IV Portfolio
+# Portfolio | Ira Gordon IV 
 
 #### NASDAQ ITCH 5.0 Parser | Electron.NET (classic) | C# (.NET 10)
 * Black-Scholes pricer, high-frequency trading (HFT) system precursor
